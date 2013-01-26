@@ -1,7 +1,6 @@
-
 ## What Example Code is Available?
 
-See the [Example Usage](https://github.com/PTCInc/solr-php-client/wiki/ExampleUsage) wiki page for some PHP code as well as a link to an IBM Developer Works article.
+See the [Example Usage](https://github.com/PTCInc/solr-php-client/wiki/Example-Usage) wiki page for some PHP code as well as a link to an IBM Developer Works article.
 
 ## How Can I Use Additional Parameters (like fq, facet, etc)?
 
